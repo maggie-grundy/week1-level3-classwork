@@ -1,0 +1,21 @@
+{
+  "name": "week1-level3-classwork",
+  "version": "1.0.0",
+  "description": "Initial project to learn npm",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "check:node": "node scripts/checkEnv.js",
+    "dev": "live-server --port=3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maggie-grundy/week1-level3-classwork.git"
+  },
+  "author": "maggie g",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/maggie-grundy/week1-level3-classwork/issues"
+  },
+  "homepage": "https://github.com/maggie-grundy/week1-level3-classwork#readme"
+}
