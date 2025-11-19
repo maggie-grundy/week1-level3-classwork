@@ -20,5 +20,10 @@
   "homepage": "https://github.com/maggie-grundy/week1-level3-classwork#readme",
   "devDependencies": {
     "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "bootstrap": "^5.3.8",
+    "lodash": "^4.17.21"
   }
 }
