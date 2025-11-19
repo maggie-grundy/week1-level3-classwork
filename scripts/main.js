@@ -1,0 +1,1 @@
+import { getPokemonAPI } from './services/getPokemonService.js';
